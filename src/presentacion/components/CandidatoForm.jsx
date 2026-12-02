@@ -41,7 +41,7 @@ function FieldError({ message }) {
 
     return (
         <span className="flex items-center gap-1 text-xs text-red-600">
-            <AlertCircle size={12} /> {message}
+            <AlertCircle size={12} /> <span>{message}</span>
         </span>
     );
 }
@@ -974,7 +974,7 @@ export default function CandidateForm({
                                                         onClick={addPerfil}
                                                         className={ghostAdd}
                                                     >
-                                                        <Plus size={15} /> Agregar perfil
+                                                        <Plus size={15} /> <span>Agregar perfil</span>
                                                     </button>
                                                 )}
 
@@ -1259,10 +1259,10 @@ export default function CandidateForm({
                                         {registrando ? (
                                             <>
                                                 <LoaderCircle size={16} className="animate-spin" />
-                                                Registrando...
+                                                 <span>Registrando...</span>
                                             </>
                                         ) : (
-                                            "Registrar"
+                                           <span>Registrar</span>
                                         )}
                                     </button>
 
